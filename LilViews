@@ -1,0 +1,353 @@
+# Build LilViews - Full Stack Creator-First Short Video Platform
+
+Create a production-ready web application called **LilViews**.
+
+## Tech Stack
+
+Frontend:
+
+* Next.js 15
+* React
+* TypeScript
+* Tailwind CSS
+* Shadcn UI
+
+Backend:
+
+* Supabase
+
+Database:
+
+* PostgreSQL
+
+Storage:
+
+* Cloudflare R2 (or Supabase Storage initially)
+
+Authentication:
+
+* Email
+* Google Login
+* Apple Login
+
+Payments:
+
+* Stripe
+
+Deployment:
+
+* Vercel
+
+## Design Requirements
+
+Theme:
+
+* Premium Dark Mode
+
+Colors:
+
+* Black (#000000)
+* Purple (#7C3AED)
+* White (#FFFFFF)
+
+Style:
+
+* Modern
+* Fast
+* Mobile-first
+* TikTok-inspired
+* Smooth animations
+* Professional startup quality
+
+## Landing Page
+
+Create:
+
+* Hero section
+* Features section
+* Creator benefits section
+* Download section
+* Sign Up button
+* Login button
+
+Headline:
+
+"Every Creator Deserves a Chance."
+
+Subheadline:
+
+"LilViews gives every creator a fair opportunity to grow through quality content, engagement, and discovery."
+
+## Authentication
+
+Support:
+
+* Email signup
+* Email login
+* Google authentication
+* Apple authentication
+* Password reset
+* Profile creation
+
+## User Profiles
+
+Each user profile includes:
+
+* Username
+* Display name
+* Profile picture
+* Banner image
+* Bio
+* Followers count
+* Following count
+* Total likes
+* Total views
+* Uploaded videos
+* Saved videos
+* Reposted videos
+
+## Vertical Video Feed
+
+Create a full-screen vertical video feed.
+
+Features:
+
+* Swipe up
+* Swipe down
+* Auto-play
+* Infinite scrolling
+* Like
+* Comment
+* Share
+* Save
+* Follow creator
+* Repost
+
+Performance:
+
+* Smooth scrolling
+* Lazy loading
+* Optimized playback
+
+## Video Upload System
+
+Users can:
+
+* Upload videos
+* Add title
+* Add description
+* Add hashtags
+* Add category
+* Add thumbnail
+
+Video processing:
+
+* FFmpeg integration
+* Compression
+* Thumbnail generation
+
+## Categories
+
+Include:
+
+* Drill
+* R&B
+* Rap
+* Hip-Hop
+* Pop
+* Gaming
+* Sports
+* Comedy
+* Fashion
+* Cars
+* Technology
+* Education
+* Business
+* Fitness
+* Food
+* Travel
+* Lifestyle
+* Art
+* News
+* Entertainment
+
+## Search System
+
+Allow search for:
+
+* Users
+* Videos
+* Hashtags
+* Categories
+
+## Comments System
+
+Users can:
+
+* Comment
+* Reply
+* Mention users
+* Like comments
+* Pin comments
+* Use emojis
+
+## Notifications
+
+Notifications for:
+
+* Likes
+* Comments
+* Follows
+* Mentions
+* Reposts
+* Upload processing
+
+## Following System
+
+Users can:
+
+* Follow creators
+* Unfollow creators
+* View following feed
+
+## Discovery
+
+Create:
+
+* For You Page
+* Following Feed
+* Trending Page
+* Viral Page
+* New Creators Page
+* Popular Hashtags
+* Popular Sounds
+
+## Recommendation Engine
+
+Build a recommendation system based on:
+
+* Watch time
+* Completion rate
+* Replays
+* Likes
+* Comments
+* Shares
+* Saves
+* Follows
+
+Follower count must not be the primary ranking factor.
+
+## Stories
+
+24-hour stories with:
+
+* Photos
+* Videos
+* Music
+* Polls
+* Questions
+* Reactions
+
+## Messaging
+
+Support:
+
+* Direct messages
+* Group chats
+* Images
+* Videos
+* Voice messages
+* GIFs
+* Stickers
+
+## Creator Tools
+
+Include:
+
+* Creator dashboard
+* Analytics
+* Video performance
+* Audience insights
+* Growth metrics
+
+## Monetization
+
+Prepare architecture for:
+
+* Creator fund
+* Tips
+* Gifts
+* Subscriptions
+* Affiliate links
+
+## Admin Dashboard
+
+Super Admin Email:
+
+[mason.berghmans@fluxus.school](mailto:mason.berghmans@fluxus.school)
+
+Admin capabilities:
+
+* View users
+* View videos
+* Review reports
+* Ban users
+* Restore users
+* Delete content
+* Verify creators
+* View analytics
+* View logs
+* Manage platform settings
+
+## Safety Features
+
+Implement:
+
+* Reporting system
+* Content moderation queue
+* Spam detection
+* Fake account detection
+* Copyright reporting
+* User blocking
+* User muting
+* Privacy controls
+
+## Database
+
+Generate complete Supabase schema including:
+
+* users
+* profiles
+* videos
+* comments
+* likes
+* follows
+* notifications
+* messages
+* stories
+* reports
+* hashtags
+* categories
+* analytics
+
+## Deliverables
+
+Generate:
+
+1. Complete project structure
+2. All pages
+3. Components
+4. Supabase schema
+5. Environment variables
+6. API routes
+7. Authentication
+8. Deployment instructions
+9. Seed data
+10. Responsive mobile-first UI
+
+The project must run immediately after:
+
+npm install
+npm run dev
+
+and be deployable directly to Vercel.
